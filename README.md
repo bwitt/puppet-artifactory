@@ -25,7 +25,7 @@
 
 This module manages the installation of Artifactory, (OSS or commercial editions).
 
-It has been developed for and tested with Artifactory 7 on RHEL 8, but should also function on later versions of RHEL (and its clones).
+It has been developed for and tested with Artifactory 7 on RHEL (and its clones).
 
 ## Setup
 
@@ -212,8 +212,8 @@ artifactory_access_setting { 'security.authentication.ldap.referral-strategy':
 
 ## Limitations
 
-* Tested on CentOS 8
-* Puppet/Openvox 7 or greater.
+* Tested on the operating systems listed in `metadata.json`.
+* OpenVox 8.19.0 or greater.
 * Artifactory 7 only. This module won't manage upgrading from version 6 for you.
 * Not all configuration files can currently be managed.  For example, content of the `access.config.latest.yml` configuration file.
 * This module doesn't manage the contents of Artifactory. It can not be used to create repositories, configure authentication sources, manage permissions etc.
