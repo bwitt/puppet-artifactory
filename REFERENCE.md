@@ -66,7 +66,7 @@ The following parameters are available in the `artifactory` class:
 
 Data type: `Boolean`
 
-Whether to manage the artifactory yum repository
+Whether to manage the artifactory yum (RedHat family) or apt (Debian family) repository
 
 Default value: `true`
 
@@ -90,7 +90,7 @@ Default value: `"jfrog-artifactory-${edition}"`
 
 Data type: `String[1]`
 
-The RPM version of the Artifactory package, (or `latest`, `installed` etc.)
+The package version of the Artifactory package, (or `latest`, `installed` etc.)
 
 Default value: `'installed'`
 
